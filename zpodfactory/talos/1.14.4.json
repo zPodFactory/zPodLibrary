@@ -6,7 +6,7 @@
     "component_url": "https://docs.siderolabs.com/talos/v1.14/platform-specific-installations/virtualized-platforms/vmware",
     "component_download_engine": "https",
     "component_download_file": "https://factory.talos.dev/image/903b2da78f99adef03cbbd4df6714563823f63218508800751560d3bc3557e40/v1.14.4/vmware-amd64.ova",
-    "component_download_file_checksum": "sha256:138247c25be3d39c6b0f35d39a1598f347b04d310d49706977775f13fc5fd7c9",
+    "component_download_file_checksum": "sha256:b7a9893269858dd8f573b73ed98fe6a1fc51f8c1517996ee8c71611fab9051b9",
     "component_download_file_size": "240 MB",
     "component_deploy_govc_spec": {
         "DiskProvisioning": "thin",
