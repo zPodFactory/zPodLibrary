@@ -6,8 +6,8 @@
     "component_url": "https://github.com/zPodFactory/packer-zbox",
     "component_download_engine": "https",
     "component_download_file": "https://cloud.tsugliani.fr/ova/zbox-13.8.ova",
-    "component_download_file_checksum": "sha256:ca15b5b697525c8b52e331d1abdf0f539ca5aba54481ac4207003b681f14cf28",
-    "component_download_file_size": "988 MB",
+    "component_download_file_checksum": "sha256:54966cc003511b3cb0b73fb63df3135781ee2bc43f95fed60b885d5239046254",
+    "component_download_file_size": "987 MB",
     "component_deploy_govc_spec": {
         "DiskProvisioning": "thin",
         "IPAllocationPolicy": "dhcpPolicy",
